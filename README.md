@@ -14,7 +14,8 @@ cards and lets you practise in four ways.
 - **Quiz**: photo → pick the right name out of four (or name → photo).
   The wrong answers are always girls for a girl and boys for a boy (guessed from the first name).
   Every student has to be answered correctly twice.
-- **Memory**: match photo and name pairs (4–15 pairs), with moves and time.
+- **Speed round**: 60 seconds, as many names as you can; your best score is kept.
+- **Mix-ups**: the students you confused in the quiz, side by side ("Which one is Lena?") until you can tell them apart.
 - **Typing**: type the first name; case, accents and one typo are forgiven.
   A hint reveals one letter at a time.
 - **Students**: list with the share of correct answers per student, correct
